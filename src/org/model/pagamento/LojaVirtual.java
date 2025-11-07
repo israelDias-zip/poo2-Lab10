@@ -1,4 +1,4 @@
-package org.model;
+package org.model.pagamento;
 
 import org.view.MetodoPagamento;
 
